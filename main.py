@@ -11,6 +11,8 @@ import smtplib
 from tkinter import *
 import requests
 
+from safe_arithmetic import evaluate_expression
+
 # ===============================
 #   Initialize Text-to-Speech
 # ===============================
@@ -96,15 +98,6 @@ def get_weather(city):
         return data.text
     except:
         return "Error fetching weather data."
-
-# ===============================
-#   Evaluate Expression
-# ===============================
-def evaluate_expression(expression):
-    try:
-        return eval(expression)
-    except Exception as e:
-        return f"Error: {e}"
 
 # ===============================
 #   GUI for Voice Selection
